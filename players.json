@@ -1,0 +1,13 @@
+{
+  "metric": "wc_goals",
+  "players": [
+    { "name": "Miroslav Klose", "wc_goals": 16 },
+    { "name": "Ronaldo", "wc_goals": 15 },
+    { "name": "Gerd Müller", "wc_goals": 14 },
+    { "name": "Just Fontaine", "wc_goals": 13 },
+    { "name": "Pelé", "wc_goals": 12 },
+    { "name": "Kylian Mbappé", "wc_goals": 12 },
+    { "name": "Diego Maradona", "wc_goals": 8 },
+    { "name": "Zinédine Zidane", "wc_goals": 5 }
+  ]
+}
